@@ -11,16 +11,14 @@ projects” (/eg./ [[https://compcert.inria.fr][CompCert]]).
 
 FreeSpec.Exec, an extensible plugin provided by the [[https://github.com/anssi-fr/freespec][FreeSpec framework]], is an
 attempt to improve this situation by making it easy to execute Gallina
-specifications with side-effects with ~coqc~ only. There is no need to deal with
+specifications with side effects with ~coqc~ only. There is no need to deal with
 extraction-related burden anymore.
 
 For instance, here is how you write a hello world program in Coq using
 FreeSpec.Exec.
 
 #+BEGIN_SRC coq
-Require Import Coq.Strings.String.
 Require Import FreeSpec.Program.
-Require Import FreeSpec.Exec.Plugin.
 Require Import FreeSpec.Stdlib.Console.
 
 Definition hello {ix} `{Use Console.i ix}
